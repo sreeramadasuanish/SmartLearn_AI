@@ -1,0 +1,36 @@
+# Environment files
+.env
+.env.*
+*.env
+*.jks
+*.p12
+*.pem
+
+# Logs
+logs/
+*.log
+*_logs.txt
+backend_current_logs.txt
+backend_current_logs_2.txt
+backend_logs.txt
+backend/logs/
+
+# Scripts
+*.py
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Build and Dependencies
+target/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/
