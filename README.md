@@ -4,10 +4,6 @@
 
 ---
 
-## � Demo Recording
-[![SmartLearn AI Demo](https://img.youtube.com/vi/GofScUzFKFU/0.jpg)](https://youtu.be/GofScUzFKFU)
-
-[Watch the full walkthrough on YouTube](https://youtu.be/GofScUzFKFU)
 
 ---
 
