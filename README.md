@@ -1,368 +1,318 @@
-# 🎓 SmartLearn AI
+# SmartLearn AI
 ### The Intelligent Education Platform
 
 **From teaching "A for Apple" to toddlers to explaining "Ohm’s Law," "Thermodynamics," and "Microservices" to professionals.**
 
-SmartLearn AI is a high-performance, production-ready platform that transforms static content into a personalized, grounded, and interactive learning journey.
+SmartLearn AI is a high-performance education platform that transforms static content into a personalized, grounded, and interactive learning journey.
 
-Built with **Spring Boot 3.2** and **React 18**, it delivers industrial-grade AI orchestration focused on pedagogical quality and real-world scalability.
+Built with **Spring Boot 3.2** and **React 18**, it delivers AI orchestration focused on pedagogical quality and real-world scalability.
 
 ---
 
-## 🚀 Why SmartLearn AI?
+## Why SmartLearn AI?
 
 | Capability | Description |
 |---|---|
-| 🎓 **Teacher-First Philosophy** | Augments teachers with AI-assisted tooling rather than replacing human educators. |
-| 🌍 **Universal Curriculum Support** | Adapts to standard curricula, from early childhood education to professional certifications. |
-| 🏗️ **Adaptable Architecture** | Modular architecture designed for diverse educational domains and pedagogical requirements. |
-| 📚 **Curated Categories** | Optimized learning paths for SCHOOL, PROFESSIONAL, and ENGINEERING domains. |
-| 🔐 **Privacy & Control** | Teachers manage their own content, while administrators have a global view and management privileges. |
-| 🧠 **Grounded AI Tutor** | Strict RAG-based grounding in course materials. |
-| 💬 **Lesson-Aware Intelligence** | Contextual memory and reasoning across learning modules. |
-| ⚡ **Adaptive Reliability** | Quizzes with fallback mechanisms during AI downtime and peak loads. |
-| 📄 **Seamless Ingestion** | Automated PDF/PPT-to-lesson extraction. |
-| 👥 **Multi-Role Ecosystem** | Tailored experiences for Students, Teachers, and Administrators. |
+| **Teacher-First Philosophy** | Augments teachers with AI-assisted tooling rather than replacing human educators. |
+| **Universal Curriculum Support** | Adapts to standard curricula, from early childhood education to professional certifications. |
+| **Adaptable Architecture** | Modular architecture designed for diverse educational domains and pedagogical requirements. |
+| **Curated Categories** | Optimized learning paths for SCHOOL, PROFESSIONAL, and ENGINEERING domains. |
+| **Privacy & Control** | Teachers manage their own content, while administrators have a global view and management privileges. |
+| **Grounded AI Tutor** | Strict RAG-based grounding in course materials. |
+| **Lesson-Aware Intelligence** | Contextual memory and reasoning across learning modules. |
+| **Adaptive Reliability** | Quizzes with fallback mechanisms during AI downtime and peak loads. |
+| **Seamless Ingestion** | Automated PDF/PPT-to-lesson extraction. |
+| **Multi-Role Ecosystem** | Tailored experiences for Students, Teachers, and Administrators. |
 
 ---
 
-# ✨ Platform Features
+## Platform Features
 
-## 🎓 1. Student Ecosystem
+### 1. Student Ecosystem
 
-### Dual-Mode AI Tutor (RAG)
+#### Dual-Mode AI Tutor (RAG)
 
 - **Teaching Mode:** Proactively guides students through lessons with step-by-step explanations.
 - **Doubt Mode:** Answers specific questions using Retrieval-Augmented Generation (RAG), grounded strictly in course material to prevent hallucinations.
 
-### Intelligent Learning Experience
+#### Intelligent Learning Experience
 
-- ⚡ **Response Caching:** Common student doubts are cached for 24 hours, ensuring sub-second response times for recurring questions.
-- 🧠 **Adaptive Learning Path:** Personalized learning experiences based on current lessons.
-- 📝 **Dynamic Quizzes:** AI-generated assessments tailored to lesson content.
-- 🔄 **Exploration Cache:** Quizzes are pre-generated in the background to eliminate waiting times.
-- 🛡️ **Reliability Layer:** Deterministic fallback logic ensures quiz availability even if the AI service temporarily scales or restarts.
-- 🔊 **Natural Pedagogy (TTS):** Custom-tuned Text-to-Speech with a calm, instructional tone carefully adjusted for learning focus.
-- 📊 **Mastery Matrix:** Real-time heatmaps of skill proficiency and concept mastery.
+- **Response Caching:** Common student doubts are cached for 24 hours, ensuring sub-second response times for recurring questions.
+- **Adaptive Learning Path:** Personalized learning experiences based on current lessons.
+- **Dynamic Quizzes:** AI-generated assessments tailored to lesson content.
+- **Exploration Cache:** Quizzes are pre-generated in the background to eliminate waiting times.
+- **Reliability Layer:** Deterministic fallback logic ensures quiz availability even if the AI service temporarily scales or restarts.
+- **Natural Pedagogy (TTS):** Custom-tuned Text-to-Speech with a calm, instructional tone carefully adjusted for learning focus.
+- **Mastery Matrix:** Real-time heatmaps of skill proficiency and concept mastery.
 
-## 👩‍🏫 2. Teacher & Authoring Tools
+### 2. Teacher & Authoring Tools
 
-- 🍎 **Teacher-First Design:** Enhances instructional reach while keeping educators in full control.
-- 🛠️ **Management Console:** Powerful interface for structuring Courses, Modules, and Lessons.
-- 📄 **Seamless Content Ingestion:** Automatically extracts lessons from existing PDFs and PowerPoints using integrated AI vision/parsing.
-- 👁️ **Vision-Powered Ingestion:** AI-assisted OCR for diagrams, handwritten notes, and code screenshots.
-- 🔄 **Instant Preview:** Switch into Student Mode with one click to experience content exactly as learners do.
+- **Teacher-First Design:** Enhances instructional reach while keeping educators in full control.
+- **Management Console:** Tools for structuring Courses, Modules, and Lessons.
+- **Seamless Content Ingestion:** Automatically extracts lessons from existing PDFs and PowerPoints using integrated AI vision/parsing.
+- **Vision-Powered Ingestion:** AI-assisted OCR for diagrams, handwritten notes, and code screenshots.
+- **Instant Preview:** Switch into Student Mode with one click to experience content exactly as learners do.
 
-## 🛡️ 3. Administrative Control
+### 3. Administrative Control
 
-- 🚦 **Unified Role Switcher:** Global navigation allowing authorized users to seamlessly switch between Student, Teacher, and Admin perspectives.
-- 👥 **Robust RBAC:** Advanced Role-Based Access Control and security safeguards, including protection of critical accounts from self-deletion.
+- **Unified Role Switcher:** Global navigation allowing authorized users to switch between Student, Teacher, and Admin perspectives.
+- **Robust RBAC:** Role-Based Access Control and security safeguards, including protection of critical accounts from self-deletion.
 
 ---
 
-# 🔐 Authentication & Security
+## Authentication & Security
 
-## User Flows
+### User Flows
 
 | Action | Behavior |
 |---|---|
-| **Sign-Up** | Creating an account instantly establishes a Student profile, providing immediate access to the dashboard and personalized AI Tutor. |
+| **Sign-Up** | Creating an account establishes a Student profile, providing access to the dashboard and personalized AI Tutor. |
 | **Admin Sign-In** | Redirects to Admin Panel (User Management). |
 | **Teacher Sign-In** | Redirects to Management Console (Course Management). |
 | **Student Sign-In** | Redirects to Student Dashboard (Learning Content). |
 
-## Security Architecture
+### Security Architecture
 
-- 🔑 **JWT Security:** Stateless authentication ensuring high performance and security.
-- 🛡️ **STRIDE Analyzed:** Formal threat modeling applied to identify and mitigate security risks across the entire stack.
+- **JWT Security:** Stateless authentication for application access.
+- **Role-Based Access Control (RBAC):** Separates permissions for students, teachers, and administrators.
+- **STRIDE Threat Modeling:** Security risks are considered across the application architecture.
+- **Environment-Based Configuration:** Keeps sensitive configuration outside source code.
+- **Account Safeguards:** Includes protections for critical accounts against self-deletion.
 
 ---
 
-# 🏗️ System Architecture
+## System Architecture
 
-## Technology Stack
+### Technology Stack
 
 | Layer | Technologies |
 |---|---|
 | **Backend** | Java 21, Spring Boot 3.2, Spring AI |
-| **Database** | PostgreSQL 16 + pgvector (Vector Similarity Search) |
 | **Frontend** | React 18, TailwindCSS, Lucide Icons |
-| **AI Orchestration** | Ollama (Llama3 / Nomic-Embed-Text) |
+| **Database** | PostgreSQL 16 |
+| **Vector Search** | pgvector (Vector Similarity Search) |
+| **AI Orchestration / Runtime** | Ollama |
+| **Language Model** | Llama 3 |
+| **Embedding Model** | Nomic Embed Text |
+| **API Documentation** | Swagger UI / OpenAPI |
+| **Authentication** | JWT |
 | **Containerization** | Multi-stage Docker Compose deployments |
 
-## 🌱 Automated Seeding (DataLoader)
+### Automated Seeding (DataLoader)
 
-The platform features an intelligent DataLoader that ensures a ready-to-learn state on first launch.
+The platform's DataLoader prepares an initial learning environment on first launch:
 
-1. **System Accounts:** Automatically seeds default credentials for `admin`, `teacher`, and `student` roles.
-2. **Course Library:** Populates a comprehensive Java Backend Development course with structured modules and lessons.
-3. **Vector Store Warming:** Automatically indexes all lesson content into the vector store for immediate AI Tutor readiness.
-
----
-
-# 🚀 Deployment Guide
-
-## 1. Prerequisites
-
-Make sure the following tools are installed:
-
-- Java 21 & Maven
-- Docker Desktop
-- Ollama CLI (`ollama serve` and `ollama pull llama3`)
-
-## 2. Quick Start
-
-```bash
-# Clone the repository
-git clone https://github.com/shital-desai-dev/smartlearn-ai
-
-# Enter the project directory
-cd ai-edu-platform
-
-# Start the complete ecosystem
-docker-compose up -d --build
-```
-
-## 3. Application Access
-
-| Service | URL |
-|---|---|
-| 🌐 User Portal | http://localhost:3000 |
-| 📜 API Documentation | http://localhost:8080/swagger-ui.html |
-
-### Demo Credentials
-
-| Role | Username | Password |
-|---|---|---|
-| 🎓 Student | `student` | `Student@123` |
-| 👩‍🏫 Teacher | `teacher` | `Teacher@123` |
-| 🛡️ Admin | `admin` | `Admin@123` |
-
-### 🛠️ Swagger UI – API Exploration
-
-*Interactive documentation showcasing the depth and security of the SmartLearn AI endpoints.*
-
-| Auth & Users | Content & AI |
-|:---:|:---:|
-| <img src="docs/images/swagger_ui_screenshot_1.png" width="400" alt="Swagger UI 1"> | <img src="docs/images/swagger_ui_screenshot_2.png" width="400" alt="Swagger UI 2"> |
-| <img src="docs/images/swagger_ui_screenshot_3.png" width="400" alt="Swagger UI 3"> | <img src="docs/images/swagger_ui_screenshot_4.png" width="400" alt="Swagger UI 4"> |
-| <img src="docs/images/swagger_ui_screenshot_5.png" width="400" alt="Swagger UI 5"> | |
+1. **System Accounts:** Seeds default accounts for `admin`, `teacher`, and `student` roles.
+2. **Course Library:** Populates a Java Backend Development course with structured modules and lessons.
+3. **Vector Store Warming:** Indexes lesson content into the vector store so that it is available to the AI Tutor.
 
 ---
 
-# 📊 System Diagrams
+## AI Architecture – Unified RAG
 
-## 🗺️ High-Level Architecture
+SmartLearn AI uses a **Strict Context RAG System** to improve reliability and reduce unsupported responses.
 
-*Visualizing the interaction between the User, React Frontend, Spring Boot Backend, and the AI Engine.*
+### Core Philosophy
 
-<img src="docs/images/architecture.png" width="600" height="400" alt="System Architecture">
-
-## 🔄 Sequence Diagram – RAG Flow
-
-*The journey of a doubt: query embedding → grounded retrieval → context-aware response.*
-
-<img src="docs/images/sequence_diagram.png" width="800" alt="Sequence Diagram">
-
-## 🧬 Data Flow Diagrams (DFD)
-
-| Level 0: Context | Level 1: Functional | Level 2: Detailed |
-|:---:|:---:|:---:|
-| <img src="docs/images/dfd_level_0.png" width="250" alt="DFD Level 0"> | <img src="docs/images/dfd_level_1.png" width="250" alt="DFD Level 1"> | <img src="docs/images/dfd_level_2.png" width="250" alt="DFD Level 2"> |
-
-## 🗄️ Entity Relationship Diagram (ERD)
-
-*Database schema illustrating relationships between Courses, Users, and the AI Tutor ecosystem.*
-
-<img src="docs/images/smartlearn_db_entity_relationship.png" width="800" alt="Database ERD">
-
-## 🛡️ Threat Model (STRIDE)
-
-*Detailed analysis of security boundaries and vulnerability mitigations.*
-
-<img src="docs/images/threat_model.png" width="600" height="400" alt="Threat Model">
-
----
-
-# 🧠 AI Architecture – Unified RAG
-
-SmartLearn AI uses a **Strict Context RAG System** to ensure reliability and prevent hallucinations.
-
-## Core Philosophy
-
-1. **Mandatory RAG:** No AI interaction occurs without grounded context (either lesson content or user memory).
+1. **Mandatory RAG:** AI interactions use grounded context, such as lesson content or user memory, according to the selected tutor mode.
 2. **Context Guards:** Responses are filtered based on their relevance to the active mode.
 3. **Strict Fallback Rules:** Open-domain knowledge is blocked unless explicitly allowed by the mode.
 
-## Visual Workflow
-
-```mermaid
-graph TD
-    A[User Question] --> B[TutorController]
-    B --> C[TutorService]
-    C --> D[(PgVector Store)]
-    C --> E[(Chat History)]
-    D --> F[Lesson Context]
-    E --> G[Memory Context]
-    F & G --> H{Context Guard}
-    H --> I[Prompt Construction]
-    I --> J[Ollama LLM]
-    J --> K[Grounded Response]
-
-    subgraph "Mode Logic"
-    L[Doubt: Strict]
-    M[Teaching: Guided]
-    N[Global: Open]
-    end
-
-    C -.-> L
-    C -.-> M
-    C -.-> N
-```
-
-## Modes & Behavior
+### Modes & Behavior
 
 | Mode | Route | RAG Source | Fallback Policy |
 |---|---|---|---|
-| **Global Tutor** | `/tutor` | User Memory | ✅ **Allowed:** Open-domain knowledge permitted. |
-| **Teaching Mode** | `Lesson` | Lesson Content | ⚠️ **Restricted:** Only if topic is clearly educational/related. |
-| **Doubt Mode** | `Lesson` | Lesson Content | 🛑 **Blocked:** Strict refusal if context is missing. |
+| **Global Tutor** | `/tutor` | User Memory | Open-domain knowledge is permitted. |
+| **Teaching Mode** | `Lesson` | Lesson Content | Restricted to clearly educational or related topics. |
+| **Doubt Mode** | `Lesson` | Lesson Content | Strict refusal when relevant context is missing. |
+
+### RAG Workflow
+
+1. A user submits a question.
+2. The request reaches `TutorController` and `TutorService`.
+3. Relevant lesson content is retrieved from the PostgreSQL/pgvector store.
+4. Relevant conversation history and memory are included where applicable.
+5. Context guards check whether the retrieved information is suitable for the selected tutor mode.
+6. The system constructs a prompt using the permitted context.
+7. The configured Ollama language model generates a response.
+8. The grounded response is returned to the user.
 
 ---
 
-# 📸 Application Screenshots
+## Deployment Guide
 
-## 🎓 Student & Admin Experience
+### Prerequisites
 
-| Admin & Management | Learning Experience |
-|:---:|:---:|
-| <img src="docs/images/smartlearn_ai_admin_user_management_dashboard.png" width="400" alt="Admin Dashboard"> | <img src="docs/images/smartlearn_ai_student_dashboard_overview.png" width="400" alt="Student Dashboard"> |
-| **Admin Dashboard** | **Student Dashboard** |
-| <img src="docs/images/smartlearn_ai_mangement_console.png" width="400" alt="Management Console"> | <img src="docs/images/smartlearn_ai_student_learning_path_recommendations.png" width="400" alt="Learning Path"> |
-| **Management Console** | **Learning Path** |
-| <img src="docs/images/smartlearn_ai_create_new_course.png" width="400" alt="Create Course"> | <img src="docs/images/smartlearn_ai_quiz_page.png" width="400" alt="Quiz Interface"> |
-| **Create Course** | **Quiz Interface** |
-| <img src="docs/images/smartlearn_ai_create_new_module.png" width="400" alt="Create Module"> | <img src="docs/images/smartlearn_ai_correct_answer_in_quiz.png" width="400" alt="Correct Quiz Feedback"> |
-| **Create Module** | **Quiz Feedback (Correct)** |
-| <img src="docs/images/smartlearn_ai_create_new_lesson_with_upload_content_feature.png" width="400" alt="Create Lesson"> | <img src="docs/images/smartlearn_ai_incorrect_answer_in_quiz_with_correct_feedback.png" width="400" alt="Incorrect Quiz Feedback"> |
-| **Create Lesson (Upload)** | **Quiz Feedback (Correction)** |
-| <img src="docs/images/smartlearn_ai_ladmin_user_management_create_new.png" width="400" alt="Add New User"> | <img src="docs/images/smartlearn_ai_recomended_learning_path.png" width="400" alt="AI Recommendations"> |
-| **Add New User** | **AI Recommendations** |
+Install the following tools before starting the application:
 
-## 📊 Skills Matrix & Mastery Tracking
+- Java 21
+- Maven
+- Docker Desktop and Docker Compose
+- Ollama
 
-| Skills Matrix Views | Goal & Progress Tracking |
-|:---:|:---:|
-| <img src="docs/images/smartlearn_ai_skills_matrix_summary.png" width="400" alt="Summary Stats"> | <img src="docs/images/smartlearn_ai_skills_matrix_goal_selector.png" width="400" alt="Inline Goal Selector"> |
-| **Summary Stats** | **Inline Goal Selector** |
-| <img src="docs/images/smartlearn_ai_skills-matrix.png" width="400" alt="Main Matrix"> | <img src="docs/images/smartlearn_ai_skills_matrix_explore_paths.png" width="400" alt="Explore Categories"> |
-| **Main Matrix** | **Explore Categories** |
-| <img src="docs/images/smartlearn_ai_skills_matrix_for_global_path.png" width="400" alt="Global Path Matrix"> | <img src="docs/images/smartlearn_ai_skills_matrix_for_professional_course.png" width="400" alt="Professional Path Matrix"> |
-| **Global Path Matrix** | **Professional Path Matrix** |
-| <img src="docs/images/smartlearn_ai_school_curriculum_progress_tracking.png" width="400" alt="Detailed Tracking"> | |
-| **Detailed Tracking** | |
+### Configure Ollama
 
-## 🛡️ AI Guardrails & Grounding (RAG)
+Start the Ollama service and download the language model:
 
-*Showcasing how the Dual-Mode Tutor strictly adheres to lesson content.*
+```bash
+ollama serve
+ollama pull llama3
+```
 
-| Teaching Mode Boundaries | Doubt Mode Refusals |
-|:---:|:---:|
-| <img src="docs/images/smartlearn_ai_teach__mode_handles_out_of_syllabus_que.png" width="400" alt="Teaching Mode"> | <img src="docs/images/smartlearn_ai_doubt_mode_handles_out_of_syllabus_que.png" width="400" alt="Doubt Mode"> |
-| **Handling Off-Topic (Teaching)** | **Strict Refusal (Doubt)** |
+Make sure the configured chat and embedding models are available in your Ollama environment. The embedding model used by the project is **Nomic Embed Text**.
 
-## 🌐 Public Portals – Landing & Authentication
+### Clone the Repository
 
-*The entry points for every user journey.*
+```bash
+git clone https://github.com/shital-desai-dev/smartlearn-ai.git
+cd smartlearn-ai
+```
 
-| Landing Page | Auth Flows |
-|:---:|:---:|
-| <img src="docs/images/smartlearn_ai_landing_page.png" width="400" alt="Home"> | <img src="docs/images/smartlearn_ai_sign_in_page.png" width="400" alt="Sign In"> |
-| **Home** | **Sign-In** |
-| | <img src="docs/images/smartlearn_ai_signup_page.png" width="400" alt="Sign Up"> |
-| | **Sign-Up** |
+### Configure Environment Variables
 
----
+Review `.env.example` and create the environment configuration required by your deployment. Do not commit real secrets or production credentials.
 
-# 🔮 Future Vision & Roadmap
+### Build and Run
 
-SmartLearn AI is built with a long-term vision to democratize quality education through ethical AI.
+```bash
+docker-compose up -d --build
+```
 
-### 🌐 Multi-Language Learning (Core Vision)
+### Application Access
 
-- **AI Tutor in Regional Languages:** Native support for Hindi, Marathi, Tamil, Telugu, and more.
-- **Real-Time Switching:** Seamlessly toggle languages during a lesson for better concept grasping.
-- **Cultural Adaptation:** Explanations that use culturally relevant examples, not just direct translation.
-
-### 📸 Vision-Based Learning
-
-- **Handwritten Notes Support:** Upload photos of class notes or whiteboards; the AI digitizes and explains them.
-- **Diagram Understanding:** Snap a picture of a textbook diagram (e.g., Biology, Circuits) to get an instant AI breakdown.
-- **Code From Screenshots:** Debug code directly from images or screenshots.
-
-### 🏫 School Education (Classes 1–10)
-
-- **Foundational Learning:** Expansion beyond engineering to support school curriculums.
-- **Story-Based Explanations:** AI personas that explain complex topics using stories and visuals for younger kids.
-- **Smart Difficulty Adjustment:** Automatically simplifies or deepens content based on the child's age and understanding.
-
-### 👨‍👩‍👧‍👦 Parent Dashboard (Non-Tech Friendly)
-
-- **Vernacular Insights:** Performance reports delivered in the parent's native language.
-- **Voice-Based Summaries:** "How did my child do today?" – AI answers via voice for parents who struggle with reading apps.
-- **Simple Metrics:** Focus on effort and understanding rather than complex graphs.
-
-### 📰 Daily Knowledge & Current Affairs
-
-- **AI News Curator:** Summarizes daily news (The Hindu, Indian Express) into student-friendly snippets.
-- **Exam Prep Alignment:** Automatically links news events to syllabus topics for UPSC/Banking aspirants.
-
-### ⚡ Memory Cheat Sheets
-
-- **Instant Revision:** AI generates one-page summary sheets for exams based on the student's weak areas.
-- **Formula & Concept Refreshers:** Personalized last-minute review guides.
-
-### 🤝 Ethical Positioning
-
-- **Teacher-Centric:** We are **NOT** replacing teachers. SmartLearn AI is designed to be a 24/7 teaching assistant and doubt solver.
-- **Human-in-the-Loop:** Teachers remain the primary mentors; AI handles the repetitive groundwork.
-
----
-
-# 🛠️ Technical Roadmap
-
-| Area | Planned Enhancements |
+| Service | URL |
 |---|---|
-| 🔐 **Security** | Secure password reset & account recovery. |
-| 📈 **Adaptive Learning** | AI-driven difficulty adjustment based on performance. |
-| 📊 **Analytics** | Advanced learner progress & instructor insights. |
-| 📂 **Authoring** | Teacher-focused version control for course content. |
-| 🚀 **Performance** | Distributed caching & asynchronous AI pipelines. |
-| 📱 **Mobility** | Mobile-first responsive design & offline learning support. |
-| 🏢 **Enterprise** | Full SSO integration and multi-tenant support. |
-| 🗣️ **Next-Gen TTS** | Neural AI voices with emotionally adaptive tone and pacing. |
-| 👁️ **Vision-Powered Ingestion** | AI-assisted OCR for diagrams, handwritten notes, and code screenshots. |
+| **User Portal** | http://localhost:3000 |
+| **API Documentation** | http://localhost:8080/swagger-ui.html |
+
+### Demo Credentials
+
+The following credentials are for local demonstration only. Change or disable them before deploying the application in a public or production environment.
+
+| Role | Username | Password |
+|---|---|---|
+| Student | `student` | `Student@123` |
+| Teacher | `teacher` | `Teacher@123` |
+| Admin | `admin` | `Admin@123` |
 
 ---
 
-# 🔐 Production Hardening (Mandatory)
+## Production Hardening
 
-For security, all secrets must be provided via environment variables. The application will not start without these.
+For security, application secrets and database credentials should be provided through environment variables. The application configuration expects the following variables:
 
 | Variable | Description |
 |---|---|
-| `JWT_SECRET` | 64-character hex string (`openssl rand -hex 32`) |
-| `SPRING_DATASOURCE_URL` | PostgreSQL connection URL |
-| `SPRING_DATASOURCE_USERNAME` | Database username |
-| `SPRING_DATASOURCE_PASSWORD` | Database password |
-| `SEED_ADMIN_PASSWORD` | Seed password for `admin` account |
-| `SEED_STUDENT_PASSWORD` | Seed password for `student` account |
-| `SEED_TEACHER_PASSWORD` | Seed password for `teacher` account |
+| `JWT_SECRET` | 64-character hex string (generate with `openssl rand -hex 32`). |
+| `SPRING_DATASOURCE_URL` | PostgreSQL connection URL. |
+| `SPRING_DATASOURCE_USERNAME` | Database username. |
+| `SPRING_DATASOURCE_PASSWORD` | Database password. |
+| `SEED_ADMIN_PASSWORD` | Seed password for the `admin` account. |
+| `SEED_STUDENT_PASSWORD` | Seed password for the `student` account. |
+| `SEED_TEACHER_PASSWORD` | Seed password for the `teacher` account. |
 
-Refer to `.env.example` for a complete list.
+Refer to `.env.example` for the complete list of environment variables.
 
 ---
 
-### 🎓 SmartLearn AI
-*Revolutionizing the way we learn through grounded intelligence.*
+## Future Vision & Roadmap
 
+SmartLearn AI has a long-term vision to democratize quality education through ethical AI.
+
+### Multi-Language Learning
+
+- **AI Tutor in Regional Languages:** Native support for Hindi, Marathi, Tamil, Telugu, and more.
+- **Real-Time Switching:** Switch languages during a lesson to improve concept understanding.
+- **Cultural Adaptation:** Use culturally relevant examples rather than direct translation alone.
+
+### Vision-Based Learning
+
+- **Handwritten Notes Support:** Upload photos of class notes or whiteboards for digitization and explanation.
+- **Diagram Understanding:** Upload textbook diagrams, such as Biology or circuit diagrams, for an AI-generated breakdown.
+- **Code From Screenshots:** Debug code directly from images or screenshots.
+
+### School Education (Classes 1–10)
+
+- **Foundational Learning:** Expand beyond engineering to support school curricula.
+- **Story-Based Explanations:** Use AI personas to explain complex topics through stories and visuals.
+- **Smart Difficulty Adjustment:** Simplify or deepen content based on a child's age and understanding.
+
+### Parent Dashboard
+
+- **Vernacular Insights:** Deliver performance reports in a parent's native language.
+- **Voice-Based Summaries:** Provide voice responses to questions about a child's learning progress.
+- **Simple Metrics:** Focus on effort and understanding rather than complex graphs.
+
+### Daily Knowledge & Current Affairs
+
+- **AI News Curator:** Summarize daily news, including sources such as The Hindu and The Indian Express, into student-friendly snippets.
+- **Exam Prep Alignment:** Link news events to syllabus topics for UPSC and Banking aspirants.
+
+### Memory Cheat Sheets
+
+- **Instant Revision:** Generate one-page exam revision sheets based on a student's weak areas.
+- **Formula & Concept Refreshers:** Create personalized last-minute review guides.
+
+### Ethical Positioning
+
+- **Teacher-Centric:** SmartLearn AI is not designed to replace teachers. It is intended to be a 24/7 teaching assistant and doubt solver.
+- **Human-in-the-Loop:** Teachers remain the primary mentors while AI supports repetitive groundwork.
+
+---
+
+## Technical Roadmap
+
+| Area | Planned Enhancements |
+|---|---|
+| **Security** | Secure password reset and account recovery. |
+| **Adaptive Learning** | AI-driven difficulty adjustment based on performance. |
+| **Analytics** | Advanced learner progress and instructor insights. |
+| **Authoring** | Teacher-focused version control for course content. |
+| **Performance** | Distributed caching and asynchronous AI pipelines. |
+| **Mobility** | Mobile-first responsive design and offline learning support. |
+| **Enterprise** | Full SSO integration and multi-tenant support. |
+| **Next-Gen TTS** | Neural AI voices with emotionally adaptive tone and pacing. |
+| **Vision-Powered Ingestion** | AI-assisted OCR for diagrams, handwritten notes, and code screenshots. |
+
+---
+
+## Architecture Diagrams
+
+The diagrams below are the non-UI technical visuals retained from the original README. Application screens, dashboard screenshots, and Swagger UI screenshots have been removed.
+
+> Keep these image files in `docs/images/` with the exact filenames shown below.
+
+### High-Level System Architecture
+
+Shows the interaction between the user, React frontend, Spring Boot backend, and AI engine.
+
+![High-Level System Architecture](docs/images/architecture.png)
+
+### RAG Sequence Diagram
+
+Shows the flow from a user question through retrieval and generation to a context-aware response.
+
+![RAG Sequence Diagram](docs/images/sequence_diagram.png)
+
+### Data Flow Diagrams
+
+| Level 0: Context | Level 1: Functional | Level 2: Detailed |
+|---|---|---|
+| ![DFD Level 0](docs/images/dfd_level_0.png) | ![DFD Level 1](docs/images/dfd_level_1.png) | ![DFD Level 2](docs/images/dfd_level_2.png) |
+
+### Entity Relationship Diagram
+
+Illustrates the database relationships across courses, users, and the AI Tutor ecosystem.
+
+![Entity Relationship Diagram](docs/images/smartlearn_db_entity_relationship.png)
+
+### STRIDE Threat Model
+
+Shows the security boundaries, threats, and mitigations considered in the application.
+
+![STRIDE Threat Model](docs/images/threat_model.png)
+
+---
+
+### SmartLearn AI
+*Revolutionizing the way we learn through grounded intelligence.*
